@@ -1,3 +1,5 @@
+"""Emit the Moon review: magnificent to look at, impossible to taste."""
+
 import os
 from pathlib import Path
 
